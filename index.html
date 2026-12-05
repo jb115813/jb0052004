@@ -3,89 +3,293 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Justine Berones - Portfolio</title>
+<title>Justine D. Berones | Portfolio</title>
+
 <style>
-* { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Arial, sans-serif; }
-body { background:#f0f4ff; color:#1a1a2e; }
-header { background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); color:white; text-align:center; padding:50px 20px 40px; }
-.avatar { width:130px; height:130px; background:#ff6b35; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:55px; font-weight:bold; margin:0 auto 15px; border:4px solid white; }
-header h1 { font-size:32px; margin-bottom:5px; }
-header p { opacity:0.9; font-size:16px; }
-.badge { display:inline-block; background:#ff6b35; padding:6px 16px; border-radius:20px; font-size:13px; font-weight:bold; margin-top:12px; }
-.container { max-width:850px; margin:-20px auto 30px; padding:0 15px; }
-.card { background:white; border-radius:15px; padding:25px; margin-bottom:20px; box-shadow:0 5px 20px rgba(0,0,0,0.08); }
-.card h2 { color:#302b63; margin-bottom:15px; border-left:5px solid #ff6b35; padding-left:10px; }
-.info-grid { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
-.info-box { background:#f8f9ff; padding:15px; border-radius:10px; text-align:center; }
-.info-box span { font-size:12px; color:#888; text-transform:uppercase; letter-spacing:1px; }
-.info-box b { display:block; font-size:18px; margin-top:5px; color:#1a1a2e; }
-.info-box.highlight { background:#302b63; color:white; }
-.info-box.highlight b { color:white; }
-.info-box.highlight span { color:#ffcc99; }
-.skills { display:flex; flex-wrap:wrap; gap:10px; }
-.skill { background:#eef2ff; color:#302b63; padding:8px 15px; border-radius:20px; font-weight:bold; font-size:14px; }
-.project { background:#f8f9ff; padding:15px; border-radius:10px; margin-bottom:10px; }
-.project b { color:#302b63; }
-.contact { text-align:center; }
-.contact a { display:inline-block; background:#302b63; color:white; padding:12px 25px; border-radius:25px; text-decoration:none; font-weight:bold; margin:5px; }
-footer { text-align:center; padding:20px; color:#888; font-size:13px; }
-@media(max-width:600px){ .info-grid{grid-template-columns:1fr;} header h1{font-size:26px;} }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8ff;
+    color: #383044;
+}
+
+header {
+    background: #8064a8;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #eadfff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #faf8ff, #e9def8);
+}
+
+.hero h3 {
+    color: #8064a8;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #604782;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8064a8;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #604782;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #8064a8;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    max-width: 700px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(100,70,130,0.10);
+    line-height: 1.8;
+}
+
+.info {
+    margin: 12px 0;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #e9def8;
+    color: #604782;
+    padding: 15px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.education {
+    border-left: 5px solid #8064a8;
+    text-align: left;
+}
+
+.education h3 {
+    color: #604782;
+}
+
+.career {
+    background: #e9def8;
+}
+
+footer {
+    background: #8064a8;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="avatar">JB</div>
-<h1>Justine Berones</h1>
-<p>Bachelor of Science in Information Technology</p>
-<div class="badge">🏀 3rd Year Student | BSIT 3B</div>
+    <h2>JUSTINE.</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#career">Career</a>
+    </nav>
 </header>
 
-<div class="container">
-<div class="card">
-<h2>About Me</h2>
-<p>Hi! I'm <b>Justine Berones</b>, 22 years old, a 3rd Year BSIT student. Mahilig ako sa technology at sa basketball. Gusto kong matutong gumawa ng websites at mag-improve pa bilang future IT professional.</p>
-</div>
+<!-- HOME -->
+<section class="hero" id="home">
+    <div>
+        <h3>WELCOME TO MY PORTFOLIO</h3>
+        <h1>Hi, I'm Justine!</h1>
+        <p>BS Information Technology Student</p>
+        <p>Dream Big. Work Hard. Achieve More.</p>
+        <a href="#about" class="btn">Discover More</a>
+    </div>
+</section>
 
-<div class="card">
-<h2>My Profile</h2>
-<div class="info-grid">
-<div class="info-box"><span>Full Name</span><b>Justine Berones</b></div>
-<div class="info-box"><span>Age</span><b>22 Years Old</b></div>
-<div class="info-box"><span>Course</span><b>BSIT</b></div>
-<div class="info-box"><span>Year Level</span><b>3rd Year</b></div>
-<div class="info-box highlight"><span>🏀 Sports</span><b>Basketball</b></div>
-<div class="info-box"><span>Section</span><b>BSIT 3B</b></div>
-</div>
-<p style="margin-top:15px; font-size:14px; color:#555;">Course: <b>Bachelor of Science in Information Technology</b></p>
-</div>
+<!-- ABOUT ME -->
+<section id="about">
+    <h2>About Me</h2>
 
-<div class="card">
-<h2>My Skills</h2>
-<div class="skills">
-<span class="skill">HTML</span>
-<span class="skill">CSS</span>
-<span class="skill">JavaScript</span>
-<span class="skill">GitHub</span>
-<span class="skill">Basketball</span>
-<span class="skill">Teamwork</span>
-</div>
-</div>
+    <div class="card">
+        <p>
+            Hello! My name is Justine D. Berones.
+            I am a 22-year-old student who is passionate
+            about learning technology and discovering
+            new things.
+        </p>
 
-<div class="card">
-<h2>My Projects</h2>
-<div class="project"><b>📱 My Portfolio Website</b><br>Personal portfolio na ginawa gamit ang HTML, CSS at GitHub Pages.</div>
-<div class="project"><b>🏀 Basketball & IT</b><br>Pinagsasama ko ang disiplina sa basketball - teamwork, tiyaga, at focus - sa pag-aaral ko ng IT.</div>
-</div>
+        <br>
 
-<div class="card contact">
-<h2>Contact Me</h2>
-<p style="margin-bottom:15px;">Gusto mo makilala ako? Message mo lang ako!</p>
-<a href="mailto:justineberones@example.com">📧 Email Me</a>
-<a href="https://github.com/jb115813/jb0052004">💻 My GitHub</a>
-</div>
-</div>
+        <div class="info">
+            <strong>Full Name:</strong> Justine D. Berones
+        </div>
 
-<footer>© 2026 Justine Berones | BSIT 3rd Year | Basketball Player</footer>
+        <div class="info">
+            <strong>Age:</strong> 22 Years Old
+        </div>
+
+        <div class="info">
+            <strong>Course:</strong> BS Information Technology
+        </div>
+
+        <div class="info">
+            <strong>Interest:</strong> Technology and Programming
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2>My Education</h2>
+
+    <div class="card education">
+        <h3>Cavite State University</h3>
+        <p><strong>Campus:</strong> Naic Campus</p>
+        <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+        <p><strong>Level:</strong> College Student</p>
+
+        <br>
+
+        <p>
+            I am currently pursuing my college education
+            to develop my knowledge and skills in
+            information technology.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="skill">Communication</div>
+        <div class="skill">Teamwork</div>
+        <div class="skill">Computer Skills</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Creativity</div>
+        <div class="skill">Time Management</div>
+    </div>
+</section>
+
+<!-- FUTURE CAREER -->
+<section class="career" id="career">
+    <h2>My Future Career</h2>
+
+    <div class="card">
+        <h3>Future Programmer</h3>
+
+        <br>
+
+        <p>
+            My dream is to become a successful programmer
+            in the future. I want to create useful
+            applications, develop websites, and use
+            technology to solve real-world problems.
+        </p>
+
+        <br>
+
+        <p>
+            I know that achieving my dreams requires
+            patience, dedication, and continuous learning.
+            I will continue improving my skills and
+            gaining knowledge to reach my goals.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>Justine D. Berones</h3>
+    <p>BS Information Technology Student</p>
+    <p>© 2026 | My Personal Portfolio</p>
+</footer>
+
 </body>
 </html>
